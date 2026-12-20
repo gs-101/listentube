@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2026 The Viber <theviber707@proton.me>
+// SPDX-FileCopyrightText: 2026 Gabriel Santos <git@gs-101.dev>
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -150,6 +150,6 @@ class LrclibLyricsProvider(
     }
 
     companion object {
-        private const val USER_AGENT = "ListenTube/1.0 (https://github.com/theviber707/listentube)"
+        private const val USER_AGENT = "ListenTube/1.0 (https://github.com/gs-101/listentube)"
     }
 }

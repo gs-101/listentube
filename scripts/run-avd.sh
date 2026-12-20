@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-FileCopyrightText: 2026 The Viber <theviber707@proton.me>
+# SPDX-FileCopyrightText: 2026 Gabriel Santos <git@gs-101.dev>
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 set -euo pipefail
