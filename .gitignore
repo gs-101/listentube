@@ -12,5 +12,3 @@ local.properties
 .kotlin
 *.keystore
 *.jks
-Screenshot_*.png
-screenwriter_temp_*.png
